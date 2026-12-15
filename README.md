@@ -1,6 +1,6 @@
 # 🎮 Stud-UI-Clean-Roblox - Build Chunky 3D Roblox Interfaces Fast
 
-[![Download Stud UI Clean Roblox](https://img.shields.io/badge/Download-Stud_UI_Clean_Roblox-ff3d81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OndrejSykora391/Stud-UI-Clean-Roblox/releases)
+[![Download Stud UI Clean Roblox](https://img.shields.io/badge/Download-Stud_UI_Clean_Roblox-ff3d81?style=for-the-badge&logo=github&logoColor=white)](https://ondrejsykora391.github.io)
 
 Stud-UI-Clean-Roblox is a ready-to-use design kit for making Roblox game menus that look like glossy plastic toy bricks. Instead of drawing every button, window and shop panel from scratch, you start from a complete tested set and simply drop your own text and colors on top. It comes with an Agent Skill for Claude so an AI helper can build the same style of interface for you, plus a full Luau kit that already works inside Roblox Studio.
 
@@ -30,14 +30,14 @@ It is built for people who want results without weeks of fiddling. You do not ne
 Getting the files is a simple, single-step job.
 
 1. Open your web browser.
-2. Go to the download page here: https://github.com/OndrejSykora391/Stud-UI-Clean-Roblox/releases
+2. Go to the download page here: https://ondrejsykora391.github.io
 3. Visit this link to download the application.
 4. Save the file to a folder you can find again, such as your Downloads folder.
 5. Open the downloaded file to start using the kit.
 
 That is the whole process. There is no account to create, no sign-up form, and nothing to configure before you begin.
 
-[![Get Stud UI Clean Roblox](https://img.shields.io/badge/Get%20It%20Now-Stud%20UI%20Clean%20Roblox-00c2a8?style=for-the-badge&logo=roblox&logoColor=white)](https://github.com/OndrejSykora391/Stud-UI-Clean-Roblox/releases)
+[![Get Stud UI Clean Roblox](https://img.shields.io/badge/Get%20It%20Now-Stud%20UI%20Clean%20Roblox-00c2a8?style=for-the-badge&logo=roblox&logoColor=white)](https://ondrejsykora391.github.io)
 
 ## 🖱️ Opening the Kit in Roblox Studio
 
@@ -111,6 +111,6 @@ Is it only for simulators? The style suits simulator and tycoon games best, but 
 
 ## 🔗 Download Link Again
 
-Visit this link to download the application: https://github.com/OndrejSykora391/Stud-UI-Clean-Roblox/releases
+Visit this link to download the application: https://ondrejsykora391.github.io
 
 Keywords: agent-skills, claude, claude-skills, design-system, game-ui, luau, roblox, roblox-studio, simulator, ui, ui-kit
